@@ -8,6 +8,12 @@ On GitHub I share some of the Agent Skills and utilities I’ve been putting tog
 
 ## Recent work
 
+### [Multi-cloud Docs](https://github.com/Ricardodpalmeida/multicloud-docs)
+
+Check cloud and AI answers against current official documentation from Microsoft, AWS, Google Cloud, Cloudflare, OpenAI and Anthropic, using the vendors’ existing MCP servers.
+
+[Install](https://github.com/Ricardodpalmeida/multicloud-docs#install) · [ClawHub](https://clawhub.ai/ricardodpalmeida/skills/multicloud-docs-mcp)
+
 ### [Data Storycraft](https://github.com/Ricardodpalmeida/data-storycraft-skill)
 
 Turn analysis into charts, slides and reports that make a point. Start with the audience and the decision, remove clutter, and make the takeaway clear.
@@ -24,14 +30,15 @@ Give coding agents engineering guidance that scales with the risk of each change
 
 | Skill | What it does | ClawHub downloads |
 |---|---|---:|
-| **[Data Storycraft](https://github.com/Ricardodpalmeida/data-storycraft-skill)** | Communicate data through charts, slides and reports. | [186](https://clawhub.ai/ricardodpalmeida/skills/data-storycraft) |
-| **[Whetstone](https://github.com/Ricardodpalmeida/whetstone)** | Scale engineering checks to the risk of each change. | [259](https://clawhub.ai/ricardodpalmeida/skills/whetstone) |
-| [Microsoft Learn MCP](https://github.com/Ricardodpalmeida/openclaw-mslearn-mcp) | Ground Microsoft answers in current documentation and code samples. | [2,077](https://clawhub.ai/ricardodpalmeida/skills/mslearn-mcp) |
-| [Excalidraw Diagrams](https://github.com/Ricardodpalmeida/openclaw-excalidraw-diagrams) | Generate Excalidraw drawings for Obsidian or excalidraw.com. | [1,926](https://clawhub.ai/ricardodpalmeida/skills/excalidraw-diagrams) |
-| [Book Capture for Obsidian](https://github.com/Ricardodpalmeida/book-capture-obsidian-skill) | Capture books from photos, ISBNs or Goodreads exports into Obsidian. | [1,384](https://clawhub.ai/ricardodpalmeida/skills/book-capture-obsidian) |
-| [LadybugDB openCypher](https://clawhub.ai/ricardodpalmeida/skills/ladybug-opencypher-updated) | Work with LadybugDB property graphs using openCypher and Python. | [356](https://clawhub.ai/ricardodpalmeida/skills/ladybug-opencypher-updated) |
+| **[Multi-cloud Docs](https://github.com/Ricardodpalmeida/multicloud-docs)** | Ground cloud and AI answers in official vendor documentation. | [0](https://clawhub.ai/ricardodpalmeida/skills/multicloud-docs-mcp) |
+| **[Data Storycraft](https://github.com/Ricardodpalmeida/data-storycraft-skill)** | Communicate data through charts, slides and reports. | [239](https://clawhub.ai/ricardodpalmeida/skills/data-storycraft) |
+| **[Whetstone](https://github.com/Ricardodpalmeida/whetstone)** | Scale engineering checks to the risk of each change. | [298](https://clawhub.ai/ricardodpalmeida/skills/whetstone) |
+| [Microsoft Learn MCP](https://github.com/Ricardodpalmeida/openclaw-mslearn-mcp) | Ground Microsoft answers in current documentation and code samples. | [2,137](https://clawhub.ai/ricardodpalmeida/skills/mslearn-mcp) |
+| [Excalidraw Diagrams](https://github.com/Ricardodpalmeida/openclaw-excalidraw-diagrams) | Generate Excalidraw drawings for Obsidian or excalidraw.com. | [1,986](https://clawhub.ai/ricardodpalmeida/skills/excalidraw-diagrams) |
+| [Book Capture for Obsidian](https://github.com/Ricardodpalmeida/book-capture-obsidian-skill) | Capture books from photos, ISBNs or Goodreads exports into Obsidian. | [1,432](https://clawhub.ai/ricardodpalmeida/skills/book-capture-obsidian) |
+| [LadybugDB openCypher](https://clawhub.ai/ricardodpalmeida/skills/ladybug-opencypher-updated) | Work with LadybugDB property graphs using openCypher and Python. | [395](https://clawhub.ai/ricardodpalmeida/skills/ladybug-opencypher-updated) |
 
-<sub>6,188 downloads across 6 skills. Source: ClawHub public API, checked on 12 November 2026.</sub>
+<sub>6,487 downloads across 7 skills. Source: ClawHub public API, checked on 15 November 2026.</sub>
 
 ## Writing
 
