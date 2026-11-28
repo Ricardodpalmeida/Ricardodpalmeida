@@ -55,10 +55,12 @@ Give coding agents engineering guidance that scales with the risk of each change
 
 | Article | About |
 |---|---|
+| **[How can we organise knowledge in files for agents? Google's Open Knowledge Format](https://me.ricbits.cc/en/blog/how-can-we-organise-knowledge-in-files-for-agents-googles-open-knowledge-format/)** | Organising shared agent knowledge with Markdown, metadata, links and trust signals. |
+| **[When AI improves AI](https://me.ricbits.cc/en/blog/when-ai-improves-ai/)** | What recursive self-improvement already achieves, and why independent verification and human oversight matter. |
 | **[When do I split work across agents and when do I leave it to just one? The case of my personal programming projects.](https://me.ricbits.cc/en/blog/when-do-i-split-work-across-agents-and-when-do-i-leave-it-to-just-one-the-case-of-my-personal-programming-projects/)** | When separate contexts, parallel work and independent review justify bringing in specialists. |
 | **[AGI and the decisions I wouldn't hand over to it](https://me.ricbits.cc/en/blog/agi-and-the-decisions-i-wouldnt-hand-over-to-it/)** | Using AGI to inform decisions without handing over individual or political freedom. |
 | **[How do you create skills? How I built and tested data-storycraft](https://me.ricbits.cc/en/blog/como-criar-skills-data-storycraft/)** | Building a skill, testing it against a control, and learning from the failures. |
-| **[How do you manage agents’ context? RAG, LLM Wiki and GraphRAG](https://me.ricbits.cc/en/blog/gestao-de-contexto-em-agentes-de-ai/)** | Three ways of organising the information agents receive. |
-| **[AGI, Singularity and Superintelligence](https://me.ricbits.cc/en/blog/agi-singularidade-superinteligencia/)** | Key concepts that are often used interchangeably, but mean different things. |
+
+[All articles](https://me.ricbits.cc/en/#texts)
 
 [Website](https://me.ricbits.cc/en/) · [LinkedIn](https://www.linkedin.com/in/ricardodpa/) · [ClawHub](https://clawhub.ai/ricardodpalmeida)
