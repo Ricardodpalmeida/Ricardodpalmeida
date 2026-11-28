@@ -8,13 +8,15 @@ On GitHub I share some of the Agent Skills and utilities I’ve been putting tog
 
 ## Recent work
 
-### [Self-Improvement Memory (SIM)](https://github.com/Ricardodpalmeida/self-improvement-memory)
+### [Self-Improvement Memory (SIM)](https://github.com/Ricardodpalmeida/self-improvement-memory) ![NEW](https://img.shields.io/badge/NEW-1F5AA6?style=flat-square)
 
 Give agents a memory of fixes for recurring problems: what was tried, why, what it should fix and what actually happened. Plain Markdown, searched on demand.
 
 Based on the paper [Self-Improvement Memory Enables Continual Recursive Self-Improvement](https://arxiv.org/abs/2611.18856), adapted to everyday agent maintenance as an independent Agent Skill.
 
-[How it works](https://github.com/Ricardodpalmeida/self-improvement-memory#how-it-works) · [Install](https://github.com/Ricardodpalmeida/self-improvement-memory#install) · [ClawHub](https://clawhub.ai/ricardodpalmeida/skills/self-improvement-memory)
+In a small paired diagnostic benchmark, agents identified the working fix in **22 of 24 evaluations with memory, versus 17 without**. A second round with another vendor’s models scored **10 of 12 versus 8**. These are early results from one installation, not a general performance guarantee.
+
+[How it works](https://github.com/Ricardodpalmeida/self-improvement-memory#how-it-works) · [Results and limits](https://github.com/Ricardodpalmeida/self-improvement-memory/blob/main/BENCHMARK.md) · [Install](https://github.com/Ricardodpalmeida/self-improvement-memory#install) · [ClawHub](https://clawhub.ai/ricardodpalmeida/skills/self-improvement-memory)
 
 ### [Multi-cloud Docs](https://github.com/Ricardodpalmeida/multicloud-docs)
 
