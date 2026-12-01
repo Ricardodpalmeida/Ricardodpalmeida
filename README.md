@@ -40,16 +40,16 @@ Give coding agents engineering guidance that scales with the risk of each change
 
 | Skill | What it does | ClawHub downloads |
 |---|---|---:|
-| **[Self-Improvement Memory (SIM)](https://github.com/Ricardodpalmeida/self-improvement-memory)** | Remember attempted fixes, their rationale and observed outcomes. | [0](https://clawhub.ai/ricardodpalmeida/skills/self-improvement-memory) |
-| **[Multi-cloud Docs](https://github.com/Ricardodpalmeida/multicloud-docs)** | Ground cloud and AI answers in official vendor documentation. | [310](https://clawhub.ai/ricardodpalmeida/skills/multicloud-docs-mcp) |
-| **[Data Storycraft](https://github.com/Ricardodpalmeida/data-storycraft-skill)** | Communicate data through charts, slides and reports. | [456](https://clawhub.ai/ricardodpalmeida/skills/data-storycraft) |
-| **[Whetstone](https://github.com/Ricardodpalmeida/whetstone)** | Scale engineering checks to the risk of each change. | [539](https://clawhub.ai/ricardodpalmeida/skills/whetstone) |
-| [Microsoft Learn MCP](https://github.com/Ricardodpalmeida/openclaw-mslearn-mcp) | Ground Microsoft answers in current documentation and code samples. | [2,363](https://clawhub.ai/ricardodpalmeida/skills/mslearn-mcp) |
-| [Excalidraw Diagrams](https://github.com/Ricardodpalmeida/openclaw-excalidraw-diagrams) | Generate Excalidraw drawings for Obsidian or excalidraw.com. | [2,256](https://clawhub.ai/ricardodpalmeida/skills/excalidraw-diagrams) |
-| [Book Capture for Obsidian](https://github.com/Ricardodpalmeida/book-capture-obsidian-skill) | Capture books from photos, ISBNs or Goodreads exports into Obsidian. | [1,700](https://clawhub.ai/ricardodpalmeida/skills/book-capture-obsidian) |
-| [LadybugDB openCypher](https://clawhub.ai/ricardodpalmeida/skills/ladybug-opencypher-updated) | Work with LadybugDB property graphs using openCypher and Python. | [657](https://clawhub.ai/ricardodpalmeida/skills/ladybug-opencypher-updated) |
+| **[Self-Improvement Memory (SIM)](https://github.com/Ricardodpalmeida/self-improvement-memory)** | Remember attempted fixes, their rationale and observed outcomes. | [189](https://clawhub.ai/ricardodpalmeida/skills/self-improvement-memory) |
+| **[Multi-cloud Docs](https://github.com/Ricardodpalmeida/multicloud-docs)** | Ground cloud and AI answers in official vendor documentation. | [320](https://clawhub.ai/ricardodpalmeida/skills/multicloud-docs-mcp) |
+| **[Data Storycraft](https://github.com/Ricardodpalmeida/data-storycraft-skill)** | Communicate data through charts, slides and reports. | [469](https://clawhub.ai/ricardodpalmeida/skills/data-storycraft) |
+| **[Whetstone](https://github.com/Ricardodpalmeida/whetstone)** | Scale engineering checks to the risk of each change. | [550](https://clawhub.ai/ricardodpalmeida/skills/whetstone) |
+| [Microsoft Learn MCP](https://github.com/Ricardodpalmeida/openclaw-mslearn-mcp) | Ground Microsoft answers in current documentation and code samples. | [2,378](https://clawhub.ai/ricardodpalmeida/skills/mslearn-mcp) |
+| [Excalidraw Diagrams](https://github.com/Ricardodpalmeida/openclaw-excalidraw-diagrams) | Generate Excalidraw drawings for Obsidian or excalidraw.com. | [2,274](https://clawhub.ai/ricardodpalmeida/skills/excalidraw-diagrams) |
+| [Book Capture for Obsidian](https://github.com/Ricardodpalmeida/book-capture-obsidian-skill) | Capture books from photos, ISBNs or Goodreads exports into Obsidian. | [1,716](https://clawhub.ai/ricardodpalmeida/skills/book-capture-obsidian) |
+| [LadybugDB openCypher](https://clawhub.ai/ricardodpalmeida/skills/ladybug-opencypher-updated) | Work with LadybugDB property graphs using openCypher and Python. | [668](https://clawhub.ai/ricardodpalmeida/skills/ladybug-opencypher-updated) |
 
-<sub>8,281 downloads across 8 skills. Source: ClawHub public API, checked on 28 November 2026. Downloads are not unique users.</sub>
+<sub>8,564 downloads across 8 skills. Source: ClawHub public API, checked on 1 December 2026. Downloads are not unique users.</sub>
 
 ## Writing
 
