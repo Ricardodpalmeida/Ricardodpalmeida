@@ -1,12 +1,18 @@
 # Ricardo Almeida
 
-Hi, I’m Ricardo. I’m a Senior AI Tech Lead/Architect at PwC Portugal and a PhD student studying multi-agent structures.
+Hi, I’m Ricardo. I’m a Senior AI Tech Lead and Architect at PwC Portugal, and a PhD researcher working on GenAI architectures and multi-agent systems.
 
-Most of my work involves AI implementation, architecture and strategy projects, across low-code and pro-code.
+I work on AI strategy, architecture and delivery, from prototypes to production.
 
-On GitHub I share some of the Agent Skills and utilities I’ve been putting together. I also write at [ricbits](https://me.ricbits.cc/en/), mostly about AI and whatever else I feel like writing about.
+On GitHub I share open research, Agent Skills and utilities. I also write at [ricbits](https://me.ricbits.cc/en/), mostly about AI.
 
 ## Recent work
+
+### [LLM Bias Lab](https://github.com/Ricardodpalmeida/llm-bias-lab)
+
+Open data and code exploring how language models see the world. The first study asks 20 models from seven companies to rate 202 places on democracy, press freedom, corruption and civil liberties, then compares their answers with expert indices. The published analysis can be reproduced offline with Python.
+
+[Interactive maps and article](https://me.ricbits.cc/en/blog/how-do-ai-models-see-the-world-democracy-press-corruption-and-liberties-with-20-models/) · [Data and methods](https://github.com/Ricardodpalmeida/llm-bias-lab/tree/maps-v1/maps) · [Reproduce the analysis](https://github.com/Ricardodpalmeida/llm-bias-lab#reproduce-in-one-command)
 
 ### [Self-Improvement Memory (SIM)](https://github.com/Ricardodpalmeida/self-improvement-memory)
 
@@ -40,16 +46,16 @@ Give coding agents engineering guidance that scales with the risk of each change
 
 | Skill | What it does | ClawHub downloads |
 |---|---|---:|
-| **[Self-Improvement Memory (SIM)](https://github.com/Ricardodpalmeida/self-improvement-memory)** | Remember attempted fixes, their rationale and observed outcomes. | [322](https://clawhub.ai/ricardodpalmeida/skills/self-improvement-memory) |
-| **[Multi-cloud Docs](https://github.com/Ricardodpalmeida/multicloud-docs)** | Ground cloud and AI answers in official vendor documentation. | [461](https://clawhub.ai/ricardodpalmeida/skills/multicloud-docs-mcp) |
-| **[Data Storycraft](https://github.com/Ricardodpalmeida/data-storycraft-skill)** | Communicate data through charts, slides and reports. | [602](https://clawhub.ai/ricardodpalmeida/skills/data-storycraft) |
-| **[Whetstone](https://github.com/Ricardodpalmeida/whetstone)** | Scale engineering checks to the risk of each change. | [675](https://clawhub.ai/ricardodpalmeida/skills/whetstone) |
-| [Microsoft Learn MCP](https://github.com/Ricardodpalmeida/openclaw-mslearn-mcp) | Ground Microsoft answers in current documentation and code samples. | [2,508](https://clawhub.ai/ricardodpalmeida/skills/mslearn-mcp) |
-| [Excalidraw Diagrams](https://github.com/Ricardodpalmeida/openclaw-excalidraw-diagrams) | Generate Excalidraw drawings for Obsidian or excalidraw.com. | [2,414](https://clawhub.ai/ricardodpalmeida/skills/excalidraw-diagrams) |
-| [Book Capture for Obsidian](https://github.com/Ricardodpalmeida/book-capture-obsidian-skill) | Capture books from photos, ISBNs, titles or Goodreads exports into Obsidian. | [1,846](https://clawhub.ai/ricardodpalmeida/skills/book-capture-obsidian) |
-| [LadybugDB openCypher](https://clawhub.ai/ricardodpalmeida/skills/ladybug-opencypher-updated) | Work with LadybugDB property graphs using openCypher and Python. | [749](https://clawhub.ai/ricardodpalmeida/skills/ladybug-opencypher-updated) |
+| **[Self-Improvement Memory (SIM)](https://github.com/Ricardodpalmeida/self-improvement-memory)** | Remember attempted fixes, their rationale and observed outcomes. | [346](https://clawhub.ai/ricardodpalmeida/skills/self-improvement-memory) |
+| **[Multi-cloud Docs](https://github.com/Ricardodpalmeida/multicloud-docs)** | Ground cloud and AI answers in official vendor documentation. | [487](https://clawhub.ai/ricardodpalmeida/skills/multicloud-docs-mcp) |
+| **[Data Storycraft](https://github.com/Ricardodpalmeida/data-storycraft-skill)** | Communicate data through charts, slides and reports. | [625](https://clawhub.ai/ricardodpalmeida/skills/data-storycraft) |
+| **[Whetstone](https://github.com/Ricardodpalmeida/whetstone)** | Scale engineering checks to the risk of each change. | [696](https://clawhub.ai/ricardodpalmeida/skills/whetstone) |
+| [Microsoft Learn MCP](https://github.com/Ricardodpalmeida/openclaw-mslearn-mcp) | Ground Microsoft answers in current documentation and code samples. | [2,534](https://clawhub.ai/ricardodpalmeida/skills/mslearn-mcp) |
+| [Excalidraw Diagrams](https://github.com/Ricardodpalmeida/openclaw-excalidraw-diagrams) | Generate Excalidraw drawings for Obsidian or excalidraw.com. | [2,438](https://clawhub.ai/ricardodpalmeida/skills/excalidraw-diagrams) |
+| [Book Capture for Obsidian](https://github.com/Ricardodpalmeida/book-capture-obsidian-skill) | Capture books from photos, ISBNs, titles or Goodreads exports into Obsidian. | [1,871](https://clawhub.ai/ricardodpalmeida/skills/book-capture-obsidian) |
+| [LadybugDB openCypher](https://clawhub.ai/ricardodpalmeida/skills/ladybug-opencypher-updated) | Work with LadybugDB property graphs using openCypher and Python. | [762](https://clawhub.ai/ricardodpalmeida/skills/ladybug-opencypher-updated) |
 
-<sub>9,577 downloads across 8 skills. Source: ClawHub public API, checked on 5 December 2026.</sub>
+<sub>9,759 downloads across 8 skills. Source: ClawHub public API, checked on 7 December 2026.</sub>
 
 ## Writing
 
