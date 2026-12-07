@@ -49,7 +49,7 @@ Give coding agents engineering guidance that scales with the risk of each change
 | [Book Capture for Obsidian](https://github.com/Ricardodpalmeida/book-capture-obsidian-skill) | Capture books from photos, ISBNs, titles or Goodreads exports into Obsidian. | [1,846](https://clawhub.ai/ricardodpalmeida/skills/book-capture-obsidian) |
 | [LadybugDB openCypher](https://clawhub.ai/ricardodpalmeida/skills/ladybug-opencypher-updated) | Work with LadybugDB property graphs using openCypher and Python. | [749](https://clawhub.ai/ricardodpalmeida/skills/ladybug-opencypher-updated) |
 
-<sub>9,577 downloads across 8 skills. Source: ClawHub public API, checked on 5 December 2026. Downloads are not unique users.</sub>
+<sub>9,577 downloads across 8 skills. Source: ClawHub public API, checked on 5 December 2026.</sub>
 
 ## Writing
 
